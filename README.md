@@ -1,6 +1,6 @@
 # Neovim config
 
-[LazyVim](https://www.lazyvim.org/) with the Dayfox theme and support for Markdown, JSON, and LaTeX. TeX Live is optional.
+[LazyVim](https://www.lazyvim.org/) with the Dayfox theme and support for Markdown, JSON, LaTeX, and Typst. TeX Live and the Typst CLI are optional.
 
 ## Set up a new Mac
 
@@ -42,6 +42,12 @@ brew install --cask mactex-no-gui
 ```
 
 Open a new terminal and run `command -v latexmk`. If it prints nothing, add `/Library/TeX/texbin` to your shell's `PATH`. In a `.tex` file, use `\ll` to start or stop compilation and `\lv` to open the PDF. The config uses the default macOS PDF viewer, or [Skim](https://skim-app.sourceforge.io/) for SyncTeX if Skim is installed in `/Applications` (`brew install --cask skim`).
+
+## Typst (optional)
+
+Typst works without anything else installed. On first launch, Mason installs [tinymist](https://github.com/Myriad-Dreamin/tinymist), which bundles a Typst compiler and handles completion, diagnostics, formatting, and PDF export. In a `.typ` file, use `\ll` to toggle a live preview in the browser, and `\lv` to export the PDF and open it (in Skim, if it's installed). The first preview downloads a small helper, websocat. See the [Typst cheatsheet](cheatsheets/06-typst.md) for all the keys.
+
+To compile from a shell, also install the Typst CLI with `brew install typst`.
 
 ## Keep both Macs in sync
 

@@ -1,6 +1,6 @@
 # Neovim cheatsheets
 
-A personal reference for this Mac: Neovim + LazyVim, Dayfox theme, Snacks Explorer and terminal, Markdown preview, and VimTeX + texlab + Skim.
+A personal reference for this Mac: Neovim + LazyVim, Dayfox theme, Snacks Explorer and terminal, Markdown preview, VimTeX + texlab + Skim, and Typst with tinymist.
 
 Checked against the local configuration and installed plugin documentation on **23 November 2026**.
 
@@ -14,6 +14,7 @@ Checked against the local configuration and installed plugin documentation on **
 | [Terminal](04-terminal.md) | Opening a shell, hiding it, scrolling, switching panes |
 | [Markdown](05-markdown.md) | Rendering inside Neovim and live browser preview |
 | [LaTeX](nvim-latex-cheatsheet.md) | Compilation, PDF navigation, math, environments, citations |
+| [Typst](06-typst.md) | Live preview, PDF export, tinymist language features |
 
 ## How to read the keys
 
@@ -21,7 +22,7 @@ Checked against the local configuration and installed plugin documentation on **
 - `Space f n` means press **Space**, then **f**, then **n**, in sequence.
 - `Ctrl h` means hold **Control** and press **h**.
 - Uppercase keys use **Shift**: `H` = `Shift h`, `T` = `Shift t`.
-- `<leader>` is **Space**. `<localleader>` is **backslash** (`\`), used by VimTeX.
+- `<leader>` is **Space**. `<localleader>` is **backslash** (`\`), used by VimTeX and the Typst keys.
 - `\ll` means backslash, lowercase L, lowercase L. Press these keys in sequence.
 - Commands beginning with `:` are typed inside Neovim and finished with **Enter**.
 - Shell commands go in a terminal.
@@ -46,6 +47,7 @@ Press **Space** and pause to see LazyVim's shortcut menu. In Explorer's file lis
 | Toggle Markdown rendering | `Space u m` in a Markdown buffer |
 | Toggle Markdown browser preview | `Space c p` in a Markdown buffer |
 | Toggle LaTeX continuous compilation | `\ll` in a LaTeX buffer |
+| Toggle Typst live preview | `\ll` in a Typst buffer |
 
 The file names across the top are **buffers**. The numbers at the far right are **tab pages**. Use `L` / `H` to cycle through files; `Space Tab ]` / `Space Tab [` switches tab layouts.
 
@@ -68,7 +70,7 @@ From an existing Neovim session:
 | Command | Purpose |
 | --- | --- |
 | `:Lazy` | Manage installed plugins |
-| `:LazyExtras` | Enable language support such as `lang.markdown` or `lang.tex` |
+| `:LazyExtras` | Enable language support such as `lang.markdown`, `lang.tex`, or `lang.typst` |
 | `:Mason` | Manage language servers and formatting tools |
 | `:checkhealth` | Diagnose environment and plugin issues |
 | `:echo g:colors_name` | Show the current theme; configured default is `dayfox` |
