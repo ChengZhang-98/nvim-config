@@ -13,7 +13,7 @@
 2. Install [Homebrew](https://brew.sh/) and follow its shell setup instructions. Then install the editor and its tools. This config uses Neovim 0.12 or newer.
 
    ```sh
-   brew install neovim git ripgrep fd tree-sitter-cli
+   brew install neovim git ripgrep fd tree-sitter-cli node
    ```
 
    A [Nerd Font](https://www.nerdfonts.com/) is optional. If icons appear as boxes, install one and select it in your terminal settings.
